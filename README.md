@@ -1,3 +1,5 @@
+Partners: Sid Mathur (smathur24@wisc.edu), Artur Sobol (arsobol@wisc.edu)
+
 # P5: MadLang Code Generation
 
 ## Overview
