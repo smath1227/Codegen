@@ -1,0 +1,6 @@
+fn main(): int {
+    x: int = input();
+    y: int = input();
+    output(x + y);
+    return 0;
+}

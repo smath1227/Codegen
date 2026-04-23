@@ -1,0 +1,12 @@
+fn main(): int {
+  y: int = 10;
+
+  fn bump(x: int): int {
+    y = y + x;
+    return y;
+  }
+
+  output(bump(7));
+  output(y);
+  return 0;
+}

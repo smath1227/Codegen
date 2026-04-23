@@ -1,0 +1,5 @@
+/spim
+/src/spim
+/src/*.o
+/src/test.out
+/src/y.output

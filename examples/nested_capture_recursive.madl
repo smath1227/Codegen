@@ -1,0 +1,20 @@
+// Expected output:
+// 20
+
+fn outer(seed: int): int {
+    bonus: int = seed;
+
+    fn accum(n: int): int {
+        if (n == 0) {
+            return bonus;
+        }
+        return n + accum(n - 1);
+    }
+
+    return accum(4);
+}
+
+fn main(): int {
+    output(outer(10));
+    return 0;
+}
